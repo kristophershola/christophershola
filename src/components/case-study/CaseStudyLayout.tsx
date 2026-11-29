@@ -21,7 +21,7 @@ export const CaseStudyLayout: React.FC<CaseStudyLayoutProps> = ({ study }) => {
   );
 
   return (
-    <div className="relative w-full min-h-screen md:h-screen md:overflow-hidden text-[#F3F3F4] select-none flex flex-col justify-between bg-[#191817]">
+    <div className="relative w-full min-h-screen md:h-screen md:overflow-hidden text-[#F3F3F4] select-none flex flex-col justify-between">
       {/* Global Navigation */}
       <Navbar />
 
